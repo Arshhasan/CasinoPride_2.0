@@ -1,0 +1,236 @@
+info: ===> TimeStamp : 2026-01-07 08:40:14===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 08:40:14===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 08:40:15===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 08:40:15===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 08:40:15===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDIxOjEwOjI0IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3NzE0MDI0fQ.uKK7lx1Jzt-_dDZ0fG-8m2J091HcNSA3IHyryh_jSuM')"}
+info: ===> TimeStamp : 2026-01-07 09:04:28===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 09:04:28===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 09:04:28===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 09:04:28===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 09:04:28===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-07 09:04:48===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 09:04:48===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 09:04:48===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 09:04:48===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 09:04:48===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-07 09:04:59===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 09:04:59===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 09:04:59===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 09:04:59===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-07 09:04:59===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 09:05:12===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 09:05:12===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 09:05:12===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 09:05:12===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-07 09:05:12===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 09:05:26===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 09:05:26===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 09:05:26===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 09:05:26===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-07 09:05:26===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 09:05:42===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 09:05:42===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 09:05:42===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 09:05:42===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 09:05:42===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-07 09:06:20===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 09:06:20===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 09:06:20===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 09:06:20===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-07 09:06:20===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 10:19:58===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-07 10:20:03===> API : null ===> Message : BOOKING SERVER running on port 9016
+info: ===> TimeStamp : 2026-01-07 11:30:00===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 11:30:00===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 11:30:01===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 11:30:01===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 11:30:01===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-07 11:32:47===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 11:32:47===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 11:32:47===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 11:32:47===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 11:32:47===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-07 11:32:54===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 11:32:54===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 11:32:54===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 11:32:54===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 11:32:54===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-07 11:32:55===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 11:32:55===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 11:32:55===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 11:32:55===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-07 11:32:55===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 11:32:56===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 11:32:57===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 11:32:57===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 11:32:57===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-07 11:32:57===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 11:40:26===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-07 11:40:38===> API : null ===> Message : BOOKING SERVER running on port 9016
+info: ===> TimeStamp : 2026-01-07 11:48:52===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 11:48:52===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 11:48:52===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 11:48:52===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-07 11:48:52===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 12:09:28===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-07 12:09:28===> API : null ===> Message : BOOKING SERVER running on port 9016
+info: ===> TimeStamp : 2026-01-07 12:09:43===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 12:09:44===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 12:09:44===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 12:09:44===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 15:54:26===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 15:54:26===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 15:54:26===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 15:54:26===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categoryDiscounts',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiV2VkIEphbiAwNyAyMDI2IDExOjU1OjE2IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6NSwiaWF0IjoxNzY3NzY3MTE2fQ.rmSO-qjwt6GYPPZUPiG2kRKQ3BpiRyhnntNCELTh1GE')"}
+info: ===> TimeStamp : 2026-01-07 15:54:26===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 15:54:27===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 15:54:27===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 15:54:27===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 15:54:27===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 15:54:27===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 15:54:27===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 15:54:27===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 15:54:27===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 15:54:27===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-07 16:01:40===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 16:01:40===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 16:01:40===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 16:01:40===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categoryDiscounts',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiV2VkIEphbiAwNyAyMDI2IDExOjU1OjE2IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6NSwiaWF0IjoxNzY3NzY3MTE2fQ.rmSO-qjwt6GYPPZUPiG2kRKQ3BpiRyhnntNCELTh1GE')"}
+info: ===> TimeStamp : 2026-01-07 16:01:40===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 16:01:41===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 16:01:41===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 16:01:41===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 16:01:41===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 16:01:41===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 16:01:41===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 16:01:41===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 16:01:41===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 16:01:41===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-07 16:04:45===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 16:04:45===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 16:04:45===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 16:04:45===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categoryDiscounts',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiV2VkIEphbiAwNyAyMDI2IDExOjU1OjE2IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6NSwiaWF0IjoxNzY3NzY3MTE2fQ.rmSO-qjwt6GYPPZUPiG2kRKQ3BpiRyhnntNCELTh1GE')"}
+info: ===> TimeStamp : 2026-01-07 16:04:45===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 16:04:46===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 16:04:46===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 16:04:46===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 16:04:46===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 16:04:46===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 16:04:46===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 16:04:46===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 16:04:46===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 16:04:46===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-07 16:05:35===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 16:05:35===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 16:05:35===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 16:05:35===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categoryDiscounts',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiV2VkIEphbiAwNyAyMDI2IDExOjU1OjE2IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6NSwiaWF0IjoxNzY3NzY3MTE2fQ.rmSO-qjwt6GYPPZUPiG2kRKQ3BpiRyhnntNCELTh1GE')"}
+info: ===> TimeStamp : 2026-01-07 16:05:35===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-07 16:05:36===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 16:05:36===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 16:05:36===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 16:05:36===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 16:05:36===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 16:05:36===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 16:05:36===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 16:05:36===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 16:05:36===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-07 16:19:45===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 16:19:45===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 16:19:45===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 16:19:45===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 16:19:46===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 16:19:46===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 16:19:46===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 16:19:46===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 16:19:46===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 16:19:46===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 16:19:46===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 16:19:46===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 16:19:46===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-07 16:20:16===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 16:20:16===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 16:20:16===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 16:20:16===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 16:20:17===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 16:20:17===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 16:20:17===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 16:20:17===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 16:20:17===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 16:20:17===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 16:20:17===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 16:20:17===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 16:20:17===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-07 16:21:17===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 16:21:17===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 16:21:17===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 16:21:17===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 16:21:17===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 16:21:17===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 16:21:17===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 16:21:17===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-07 16:21:17===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 16:21:29===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 16:21:29===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 16:21:29===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 16:21:29===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 16:21:29===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 16:21:29===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 16:21:29===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 16:21:29===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 16:21:29===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-07 19:40:58===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 19:40:58===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 19:40:58===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 19:40:58===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 19:40:58===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 19:40:58===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 19:40:58===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 19:40:58===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-07 19:40:58===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 19:41:15===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 19:41:15===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 19:41:15===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 19:41:15===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 19:41:15===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 19:41:15===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 19:41:15===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 19:41:15===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 19:41:15===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-07 20:10:11===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 20:10:11===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 20:10:11===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 20:10:11===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 20:10:11===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 20:10:11===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 20:10:11===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 20:10:11===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 20:10:11===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-07 20:26:06===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 20:26:06===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 20:26:06===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 20:26:06===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 20:26:06===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 20:26:06===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 20:26:06===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 20:26:06===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 20:26:06===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-07 20:26:18===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 20:26:18===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 20:26:18===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 20:26:18===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 20:26:18===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 20:26:18===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 20:26:18===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 20:26:18===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 20:26:18===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-07 20:27:07===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-07 20:27:09===> API : null ===> Message : BOOKING SERVER running on port 9016
+info: ===> TimeStamp : 2026-01-07 20:27:41===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-07 20:27:41===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-07 20:27:42===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-07 20:27:42===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-07 20:27:42===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-07 20:27:42===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-07 20:27:42===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-07 20:27:42===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-07 20:27:42===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed

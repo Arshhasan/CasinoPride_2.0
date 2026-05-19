@@ -1,0 +1,6 @@
+info: ===> TimeStamp : 2026-01-05 11:36:56===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-05 11:36:57===> API : null ===> Message : BILLING SERVER running on port undefined
+info: ===> TimeStamp : 2026-01-05 11:41:48===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-05 11:41:48===> API : null ===> Message : BILLING SERVER running on port 9018
+info: ===> TimeStamp : 2026-01-05 20:25:47===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-05 20:25:49===> API : null ===> Message : BILLING SERVER running on port 9018

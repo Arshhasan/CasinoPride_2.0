@@ -1,0 +1,36 @@
+info: ===> TimeStamp : 2026-01-08 12:55:06===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-08 12:55:06===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-08 12:55:06===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-08 12:55:06===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-08 12:55:06===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-08 12:55:06===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-08 12:55:06===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-08 12:55:06===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-08 12:55:06===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-08 13:13:47===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-08 13:13:47===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-08 13:13:47===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-08 13:13:48===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-08 13:13:48===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-08 13:13:48===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-08 13:13:48===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-08 13:13:48===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-08 13:13:48===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-08 13:16:30===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-08 13:16:30===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-08 13:16:30===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-08 13:16:30===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-08 13:16:30===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-08 13:16:30===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-08 13:16:30===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-08 13:16:30===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-08 13:16:30===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-08 13:21:35===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-08 13:21:35===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-08 13:21:35===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-08 13:21:35===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-08 13:21:35===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-08 13:21:35===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-08 13:21:35===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetails() Error:: Invalid Request :: {"value":{"bookingId":"null"},"error":{"_original":{"bookingId":"null"},"details":[{"message":"\"bookingId\" must be a number","path":["bookingId"],"type":"number.base","context":{"label":"bookingId","value":"null","key":"bookingId"}}]}}
+info: ===> TimeStamp : 2026-01-08 13:21:35===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-08 13:21:35===> API : /api/booking/getBookingDetails?bookingId=null ===> Message : getBookingDetailsResponse() completed

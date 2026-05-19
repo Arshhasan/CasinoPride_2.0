@@ -1,0 +1,527 @@
+info: ===> TimeStamp : 2026-01-13 11:09:26===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:09:26===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:09:26===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:09:27===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:09:27===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:09:27===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:09:27===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:09:27===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:09:28===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:09:28===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:09:28===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:09:28===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:09:28===> API : /api/billing/uploadBillFile ===> Message : uploadBillFile() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:09:28===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:09:28===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileDBResult :: Error :: {}
+info: ===> TimeStamp : 2026-01-13 11:09:28===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:13:52===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:13:52===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:13:52===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:13:52===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:13:52===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWise() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:13:52===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWise() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:13:52===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWiseDBResult :: Error :: {"errno":-4058,"code":"ENOENT","syscall":"mkdir","path":"E:\\React\\CasinoPride2BE\\reports\\csv"}
+info: ===> TimeStamp : 2026-01-13 11:13:52===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:13:52===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:13:57===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:13:57===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:13:57===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:13:57===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWise() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:13:57===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:13:57===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWise() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:13:57===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:13:57===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWiseDBResult :: Error :: {"errno":-4058,"code":"ENOENT","syscall":"mkdir","path":"E:\\React\\CasinoPride2BE\\reports\\csv"}
+info: ===> TimeStamp : 2026-01-13 11:13:57===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:13:59===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:13:59===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:13:59===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:13:59===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:13:59===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWise() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:13:59===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWise() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:13:59===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWiseDBResult :: Error :: {"errno":-4058,"code":"ENOENT","syscall":"mkdir","path":"E:\\React\\CasinoPride2BE\\reports\\csv"}
+info: ===> TimeStamp : 2026-01-13 11:13:59===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:13:59===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:15:26===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:15:26===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:15:26===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:15:26===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:15:26===> API : /api/billing/addBillingDetails ===> Message : getPackageItemDetails() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:15:26===> API : /api/billing/addBillingDetails ===> Message : addBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:15:26===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:15:26===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:15:28===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:15:28===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:15:29===> API : /api/billing/addBillingDetails ===> Message : addBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:15:29===> API : /api/billing/addBillingDetails ===> Message : addBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:15:30===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:15:30===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:15:30===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:15:30===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:15:30===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:15:30===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:15:30===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:15:30===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:15:31===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:15:31===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:15:31===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:15:31===> API : /api/billing/uploadBillFile ===> Message : uploadBillFile() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:15:31===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:15:31===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileDBResult :: Error :: {}
+info: ===> TimeStamp : 2026-01-13 11:15:31===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:15:31===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:17:16===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:17:16===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:17:16===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:17:16===> API : /api/billing/addBillingDetails ===> Message : addBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:17:16===> API : /api/billing/addBillingDetails ===> Message : getPackageItemDetails() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:17:16===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:17:16===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:17:16===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:17:17===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:17:17===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:17:19===> API : /api/billing/addBillingDetails ===> Message : addBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:17:19===> API : /api/billing/addBillingDetails ===> Message : addBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:17:19===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:17:19===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:17:19===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:17:19===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:17:19===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:17:19===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:17:19===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:17:19===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:17:21===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:17:21===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:17:21===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:17:21===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:17:21===> API : /api/billing/uploadBillFile ===> Message : uploadBillFile() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:17:21===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileDBResult :: Error :: {}
+info: ===> TimeStamp : 2026-01-13 11:17:21===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:17:21===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:17:40===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:17:40===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:17:40===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:17:40===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:17:40===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:17:40===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:17:40===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReportDBResult :: Error :: {"errno":-4058,"code":"ENOENT","syscall":"mkdir","path":"E:\\React\\CasinoPride2BE\\reports\\csv"}
+info: ===> TimeStamp : 2026-01-13 11:17:40===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:17:40===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:17:46===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:17:46===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:17:46===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:17:46===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:17:46===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:17:46===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:17:46===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:17:46===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReportDBResult :: Error :: {"errno":-4058,"code":"ENOENT","syscall":"mkdir","path":"E:\\React\\CasinoPride2BE\\reports\\csv"}
+info: ===> TimeStamp : 2026-01-13 11:17:46===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:18:48===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:18:48===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:18:48===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:18:48===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWise() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:18:48===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:18:48===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWise() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:18:48===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:18:48===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWiseDBResult :: Error :: {"errno":-4058,"code":"ENOENT","syscall":"mkdir","path":"E:\\React\\CasinoPride2BE\\reports\\csv"}
+info: ===> TimeStamp : 2026-01-13 11:18:48===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=1&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:43:44===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:43:44===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:43:44===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:43:44===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=2&reportTypeId=7 ===> Message : cashierReportShiftWise() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:43:44===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=2&reportTypeId=7 ===> Message : cashierReportShiftWise() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:43:44===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:43:44===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=2&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:43:44===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=2&reportTypeId=7 ===> Message : cashierReportShiftWiseDBResult :: Error :: {"errno":-4058,"code":"ENOENT","syscall":"mkdir","path":"E:\\React\\CasinoPride2BE\\reports\\csv"}
+info: ===> TimeStamp : 2026-01-13 11:43:44===> API : /api/billing/cashierReportShiftWise?date=2026-01-01&shiftId=2&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:44:00===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:44:00===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:44:00===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:44:00===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:44:00===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:44:00===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:44:00===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReportDBResult :: Error :: {"errno":-4058,"code":"ENOENT","syscall":"mkdir","path":"E:\\React\\CasinoPride2BE\\reports\\csv"}
+info: ===> TimeStamp : 2026-01-13 11:44:00===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:44:00===> API : /api/billing/cashierReport?date=2026-01-01&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:44:51===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:44:51===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:44:51===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:44:51===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:44:51===> API : /api/billing/addBillingDetails ===> Message : getPackageItemDetails() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:44:51===> API : /api/billing/addBillingDetails ===> Message : addBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:44:51===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:44:51===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:44:53===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:44:53===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:44:55===> API : /api/billing/addBillingDetails ===> Message : addBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:44:55===> API : /api/billing/addBillingDetails ===> Message : addBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:44:55===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:44:55===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:44:55===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:44:55===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:44:55===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:44:55===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:44:55===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:44:55===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:44:57===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:44:57===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:44:57===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:44:57===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:44:57===> API : /api/billing/uploadBillFile ===> Message : uploadBillFile() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:44:57===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:44:57===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileDBResult :: Error :: {}
+info: ===> TimeStamp : 2026-01-13 11:44:57===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:54:09===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:54:09===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:54:09===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:54:09===> API : /api/billing/addBillingDetails ===> Message : getPackageItemDetails() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:54:09===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:54:09===> API : /api/billing/addBillingDetails ===> Message : addBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:54:09===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:54:09===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:54:11===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:54:11===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:54:13===> API : /api/billing/addBillingDetails ===> Message : addBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:54:13===> API : /api/billing/addBillingDetails ===> Message : addBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:54:13===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:54:13===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:54:13===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:54:14===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:54:14===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:54:14===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 11:54:14===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:54:14===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() completed
+info: ===> TimeStamp : 2026-01-13 11:54:18===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 11:54:18===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 11:54:18===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 11:54:18===> API : /api/billing/uploadBillFile ===> Message : uploadBillFile() invoked!!
+info: ===> TimeStamp : 2026-01-13 11:54:18===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 11:54:19===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileDBResult :: Error :: {}
+info: ===> TimeStamp : 2026-01-13 11:54:19===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 11:54:19===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() completed
+info: ===> TimeStamp : 2026-01-13 12:00:19===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:00:19===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:00:19===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:00:19===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:00:19===> API : /api/billing/addBillingDetails ===> Message : getPackageItemDetails() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:00:19===> API : /api/billing/addBillingDetails ===> Message : addBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:00:19===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:00:19===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:00:22===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:00:22===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:00:24===> API : /api/billing/addBillingDetails ===> Message : addBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 12:00:24===> API : /api/billing/addBillingDetails ===> Message : addBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-13 12:00:24===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:00:24===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:00:24===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:00:24===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:00:24===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:00:24===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:00:24===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 12:00:24===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() completed
+info: ===> TimeStamp : 2026-01-13 12:00:26===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:00:26===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:00:26===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:00:26===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:00:26===> API : /api/billing/uploadBillFile ===> Message : uploadBillFile() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:00:26===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileDBResult :: Error :: {}
+info: ===> TimeStamp : 2026-01-13 12:00:26===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 12:00:26===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() completed
+info: ===> TimeStamp : 2026-01-13 12:29:15===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-13 12:29:15===> API : null ===> Message : BILLING SERVER running on port 9018
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10003,"ErrorMessage":"Invalid User Credentials"}
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10003","sqlMessage":"Invalid User Credentials","sql":"CALL usp_validate_request(\n              '/api/billing/getBillingDetails',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiTW9uIEphbiAxMiAyMDI2IDE4OjU2OjE2IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY4MjI0Mzc2fQ.xsLMgvaEyg2Y0v73l_btq5tscwi-X1uv4e20bVXtEHA')"}
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10003","sqlMessage":"Invalid User Credentials","sql":"CALL usp_validate_request(\n              '/api/billing/fetchVoidBill',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiTW9uIEphbiAxMiAyMDI2IDE4OjU2OjE2IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY4MjI0Mzc2fQ.xsLMgvaEyg2Y0v73l_btq5tscwi-X1uv4e20bVXtEHA')"}
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10003,"ErrorMessage":"Invalid User Credentials"}
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10003,"ErrorMessage":"Invalid User Credentials"}
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10003","sqlMessage":"Invalid User Credentials","sql":"CALL usp_validate_request(\n              '/api/billing/noShowGuestList',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiTW9uIEphbiAxMiAyMDI2IDE4OjU2OjE2IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY4MjI0Mzc2fQ.xsLMgvaEyg2Y0v73l_btq5tscwi-X1uv4e20bVXtEHA')"}
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10003","sqlMessage":"Invalid User Credentials","sql":"CALL usp_validate_request(\n              '/api/billing/getBillingDetails',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiTW9uIEphbiAxMiAyMDI2IDE4OjU2OjE2IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY4MjI0Mzc2fQ.xsLMgvaEyg2Y0v73l_btq5tscwi-X1uv4e20bVXtEHA')"}
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10003,"ErrorMessage":"Invalid User Credentials"}
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10003","sqlMessage":"Invalid User Credentials","sql":"CALL usp_validate_request(\n              '/api/billing/noShowGuestList',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiTW9uIEphbiAxMiAyMDI2IDE4OjU2OjE2IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY4MjI0Mzc2fQ.xsLMgvaEyg2Y0v73l_btq5tscwi-X1uv4e20bVXtEHA')"}
+info: ===> TimeStamp : 2026-01-13 12:36:58===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10003,"ErrorMessage":"Invalid User Credentials"}
+info: ===> TimeStamp : 2026-01-13 12:49:01===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:49:01===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:49:01===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:49:01===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:49:01===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:49:02===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:49:02===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 12:49:02===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: Error :: {"errno":-4058,"code":"ENOENT","syscall":"mkdir","path":"E:\\React\\CasinoPride2BE\\reports\\csv"}
+info: ===> TimeStamp : 2026-01-13 12:49:02===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 12:49:03===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:49:03===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:49:03===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:49:03===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:49:03===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:49:03===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:49:03===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 12:49:03===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: Error :: {"errno":-4058,"code":"ENOENT","syscall":"mkdir","path":"E:\\React\\CasinoPride2BE\\reports\\csv"}
+info: ===> TimeStamp : 2026-01-13 12:49:03===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 12:49:10===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:49:10===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:49:10===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:49:10===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:49:10===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:49:10===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:49:10===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: Error :: {"errno":-4058,"code":"ENOENT","syscall":"mkdir","path":"E:\\React\\CasinoPride2BE\\reports\\csv"}
+info: ===> TimeStamp : 2026-01-13 12:49:10===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 12:49:10===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 12:49:50===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:49:50===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:49:50===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:49:50===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:49:50===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:49:50===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:49:50===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: Error :: {"errno":-4058,"code":"ENOENT","syscall":"mkdir","path":"E:\\React\\CasinoPride2BE\\reports\\csv"}
+info: ===> TimeStamp : 2026-01-13 12:49:50===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 12:49:50===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 12:55:56===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-13 12:55:57===> API : null ===> Message : BILLING SERVER running on port 9018
+info: ===> TimeStamp : 2026-01-13 12:56:14===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:56:14===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:56:14===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:56:14===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:56:14===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:56:14===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:56:14===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: RAW Error :: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv' :: Stack: Error: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv'
+    at Object.mkdirSync (node:fs:1372:26)
+    at checkIfDirectoryExists (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:9:10)
+    at module.exports.generateCSVReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:23:5)
+    at cashierReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\controllers\reports.js:2398:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+info: ===> TimeStamp : 2026-01-13 12:56:48===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:56:48===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:56:48===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:56:48===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:56:48===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:56:48===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:56:48===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: RAW Error :: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv' :: Stack: Error: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv'
+    at Object.mkdirSync (node:fs:1372:26)
+    at checkIfDirectoryExists (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:9:10)
+    at module.exports.generateCSVReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:23:5)
+    at cashierReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\controllers\reports.js:2398:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+info: ===> TimeStamp : 2026-01-13 12:58:35===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:58:35===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:58:35===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:58:35===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:58:35===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:58:35===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:58:35===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: RAW Error :: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv' :: Stack: Error: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv'
+    at Object.mkdirSync (node:fs:1372:26)
+    at checkIfDirectoryExists (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:9:10)
+    at module.exports.generateCSVReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:23:5)
+    at cashierReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\controllers\reports.js:2398:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+info: ===> TimeStamp : 2026-01-13 12:58:57===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:58:57===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:58:57===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:58:57===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:58:57===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:58:57===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:58:57===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: RAW Error :: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv' :: Stack: Error: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv'
+    at Object.mkdirSync (node:fs:1372:26)
+    at checkIfDirectoryExists (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:9:10)
+    at module.exports.generateCSVReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:23:5)
+    at cashierReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\controllers\reports.js:2398:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: RAW Error :: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv' :: Stack: Error: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv'
+    at Object.mkdirSync (node:fs:1372:26)
+    at checkIfDirectoryExists (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:9:10)
+    at module.exports.generateCSVReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:23:5)
+    at cashierReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\controllers\reports.js:2398:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: RAW Error :: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv' :: Stack: Error: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv'
+    at Object.mkdirSync (node:fs:1372:26)
+    at checkIfDirectoryExists (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:9:10)
+    at module.exports.generateCSVReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:23:5)
+    at cashierReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\controllers\reports.js:2398:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 12:58:58===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: RAW Error :: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv' :: Stack: Error: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv'
+    at Object.mkdirSync (node:fs:1372:26)
+    at checkIfDirectoryExists (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:9:10)
+    at module.exports.generateCSVReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:23:5)
+    at cashierReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\controllers\reports.js:2398:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+info: ===> TimeStamp : 2026-01-13 13:01:14===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 13:01:14===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 13:01:14===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 13:01:14===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 13:01:14===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:01:14===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 13:01:14===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: RAW Error :: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv' :: Stack: Error: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv'
+    at Object.mkdirSync (node:fs:1372:26)
+    at checkIfDirectoryExists (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:9:10)
+    at module.exports.generateCSVReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:23:5)
+    at cashierReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\controllers\reports.js:2398:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+info: ===> TimeStamp : 2026-01-13 13:01:23===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-13 13:01:23===> API : null ===> Message : BILLING SERVER running on port 9018
+info: ===> TimeStamp : 2026-01-13 13:01:35===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 13:01:36===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 13:01:36===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 13:01:36===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 13:01:36===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 13:01:36===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:01:36===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: RAW Error :: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv' :: Stack: Error: ENOENT: no such file or directory, mkdir 'E:\React\CasinoPride2BE\reports\csv'
+    at Object.mkdirSync (node:fs:1372:26)
+    at checkIfDirectoryExists (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:9:10)
+    at module.exports.generateCSVReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\utils\Reports.js:23:5)
+    at cashierReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\controllers\reports.js:2398:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+info: ===> TimeStamp : 2026-01-13 13:01:36===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 13:01:36===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 13:04:10===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-13 13:04:10===> API : null ===> Message : BILLING SERVER running on port 9018
+info: ===> TimeStamp : 2026-01-13 13:04:55===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 13:04:55===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 13:04:55===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 13:04:55===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 13:04:55===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:04:55===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 13:04:55===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 13:04:55===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: RAW Error :: Cannot access 'path' before initialization :: Stack: ReferenceError: Cannot access 'path' before initialization
+    at cashierReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\controllers\reports.js:2422:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+info: ===> TimeStamp : 2026-01-13 13:04:55===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 13:06:41===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 13:06:41===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 13:06:41===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 13:06:41===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 13:06:41===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 13:06:41===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:06:41===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 13:06:41===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportDBResult :: RAW Error :: Cannot access 'path' before initialization :: Stack: ReferenceError: Cannot access 'path' before initialization
+    at cashierReport (C:\Freelance\Gaurav Ahlawat\casino project\CasinoPride_2.0-prod-backup\CasinoPride_2.0\CasinoPride_2.0_Prod\CasinoPride2BE\billing\controllers\reports.js:2422:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+info: ===> TimeStamp : 2026-01-13 13:06:41===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 13:07:17===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-13 13:07:17===> API : null ===> Message : BILLING SERVER running on port 9018
+info: ===> TimeStamp : 2026-01-13 13:07:44===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 13:07:44===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 13:07:44===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 13:07:44===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 13:07:44===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 13:07:44===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:07:44===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : uploadReportFile() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:07:45===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 13:07:45===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 13:09:07===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 13:09:07===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 13:09:07===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 13:09:07===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 13:09:07===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:09:07===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 13:09:07===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : uploadReportFile() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:09:07===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 13:09:07===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 13:10:51===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 13:10:51===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 13:10:51===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 13:10:51===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 13:10:51===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 13:10:51===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:10:51===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : uploadReportFile() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:10:51===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 13:10:51===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 13:10:59===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 13:10:59===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 13:10:59===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 13:10:59===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 13:10:59===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:10:59===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 13:10:59===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : uploadReportFile() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:10:59===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 13:10:59===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 13:11:23===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-13 13:11:23===> API : null ===> Message : BILLING SERVER running on port 9018
+info: ===> TimeStamp : 2026-01-13 13:11:29===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 13:11:29===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 13:11:29===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 13:11:29===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 13:11:29===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:11:29===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 13:11:30===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : uploadReportFile() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:11:30===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 13:11:30===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 13:12:03===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 13:12:03===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 13:12:03===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 13:12:03===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 13:12:03===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() invoked!!
+info: ===> TimeStamp : 2026-01-13 13:12:03===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReport() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:12:03===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : uploadReportFile() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 13:12:03===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 13:12:03===> API : /api/billing/cashierReport?date=2026-01-13&reportTypeId=6 ===> Message : cashierReportResponse() completed
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-13&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBilliDetailsByBillDate() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-13&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBill() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBill() invoked!!
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() invoked!!
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-13&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-13&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-13&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBilliDetailsByBillDate() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-13&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-13&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 16:14:01===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-13&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-13 16:14:02===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 16:14:02===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() completed
+info: ===> TimeStamp : 2026-01-13 16:14:02===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-13 16:14:02===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-13 16:14:02===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-13 16:14:02===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-13 16:14:02===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() invoked!!
+info: ===> TimeStamp : 2026-01-13 16:14:02===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-13 16:14:03===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBillResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 16:14:03===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBillResponse() completed
+info: ===> TimeStamp : 2026-01-13 16:14:03===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() invoked!
+info: ===> TimeStamp : 2026-01-13 16:14:04===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() completed

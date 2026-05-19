@@ -1,0 +1,17 @@
+info: ===> TimeStamp : 2026-03-27 17:54:36===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-27 17:54:36===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-27 17:54:36===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-27 17:54:36===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-27 17:54:36===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-03-27 17:54:36===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-27 17:54:36===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-03-27 17:54:36===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-03-27 17:54:48===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-27 17:54:48===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-27 17:54:48===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-27 17:54:48===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-27 17:54:48===> API : /api/booking/getUserByPhone?phone=9971433169 ===> Message : getUserByPhone() invoked!!
+info: ===> TimeStamp : 2026-03-27 17:54:48===> API : /api/booking/getUserByPhone?phone=9971433169 ===> Message : getUserByPhone() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-03-27 17:54:48===> API : /api/booking/getUserByPhone?phone=9971433169 ===> Message : getUserByPhone() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-27 17:54:49===> API : /api/booking/getUserByPhone?phone=9971433169 ===> Message : getUserByPhoneResponse() invoked!
+info: ===> TimeStamp : 2026-03-27 17:54:49===> API : /api/booking/getUserByPhone?phone=9971433169 ===> Message : getUserByPhoneResponse() completed

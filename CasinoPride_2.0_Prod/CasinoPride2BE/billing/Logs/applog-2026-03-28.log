@@ -1,0 +1,18 @@
+info: ===> TimeStamp : 2026-03-28 19:24:06===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-03-28 19:24:23===> API : null ===> Message : BILLING SERVER running on port 9018
+info: ===> TimeStamp : 2026-03-28 19:51:15===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-28 19:51:15===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-28 19:51:15===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-28 19:51:15===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-28 19:51:15===> API : /api/billing/reports/packagesSoldByCategory?fromDate=2026-03-04&toDate=2026-03-28 ===> Message : packagesSoldByCategory() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-28 19:51:15===> API : /api/billing/reports/packagesSoldByCategory?fromDate=2026-03-04&toDate=2026-03-28 ===> Message : packagesSoldByCategory() invoked!!
+info: ===> TimeStamp : 2026-03-28 19:51:15===> API : /api/billing/reports/packagesSoldByCategory?fromDate=2026-03-04&toDate=2026-03-28 ===> Message : packagesSoldByCategoryResponse() invoked!
+info: ===> TimeStamp : 2026-03-28 19:51:15===> API : /api/billing/reports/packagesSoldByCategory?fromDate=2026-03-04&toDate=2026-03-28 ===> Message : packagesSoldByCategoryResponse() completed
+info: ===> TimeStamp : 2026-03-28 19:51:19===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-28 19:51:19===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-28 19:51:19===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-28 19:51:19===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-28 19:51:19===> API : /api/billing/reports/packagesSoldByCategory?fromDate=2026-03-04&toDate=2026-03-28 ===> Message : packagesSoldByCategory() invoked!!
+info: ===> TimeStamp : 2026-03-28 19:51:19===> API : /api/billing/reports/packagesSoldByCategory?fromDate=2026-03-04&toDate=2026-03-28 ===> Message : packagesSoldByCategory() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-28 19:51:19===> API : /api/billing/reports/packagesSoldByCategory?fromDate=2026-03-04&toDate=2026-03-28 ===> Message : packagesSoldByCategoryResponse() invoked!
+info: ===> TimeStamp : 2026-03-28 19:51:19===> API : /api/billing/reports/packagesSoldByCategory?fromDate=2026-03-04&toDate=2026-03-28 ===> Message : packagesSoldByCategoryResponse() completed

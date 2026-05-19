@@ -1,0 +1,218 @@
+info: ===> TimeStamp : 2026-01-12 08:05:43===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-12 08:05:44===> API : null ===> Message : AUTH SERVER running on port 9012
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : /api/auth/validateuser ===> Message : validateUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : /api/auth/validateuser ===> Message : validateUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : /api/auth/validateuser ===> Message : validateUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : /api/auth/validateuser ===> Message : validateUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : /api/auth/validateuser ===> Message : validateUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : /api/auth/login ===> Message : loginUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : /api/auth/login ===> Message : loginUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 08:06:16===> API : /api/auth/login ===> Message : loginUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 08:06:17===> API : /api/auth/login ===> Message : loginUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 08:06:17===> API : /api/auth/login ===> Message : loginUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : /api/auth/validateuser ===> Message : validateUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : /api/auth/validateuser ===> Message : validateUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : /api/auth/validateuser ===> Message : validateUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : /api/auth/validateuser ===> Message : validateUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : /api/auth/validateuser ===> Message : validateUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : /api/auth/login ===> Message : loginUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : /api/auth/login ===> Message : loginUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : /api/auth/login ===> Message : loginUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : /api/auth/login ===> Message : loginUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 09:19:38===> API : /api/auth/login ===> Message : loginUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/auth/validateuser ===> Message : validateUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/auth/validateuser ===> Message : validateUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/auth/validateuser ===> Message : validateUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/auth/validateuser ===> Message : validateUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/auth/validateuser ===> Message : validateUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/auth/login ===> Message : loginUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/auth/login ===> Message : loginUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/auth/login ===> Message : loginUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/auth/login ===> Message : loginUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/auth/login ===> Message : loginUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/auth/validateuser ===> Message : validateUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/auth/validateuser ===> Message : validateUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/auth/validateuser ===> Message : validateUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/auth/validateuser ===> Message : validateUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/auth/validateuser ===> Message : validateUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/auth/login ===> Message : loginUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/auth/login ===> Message : loginUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/auth/login ===> Message : loginUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/auth/login ===> Message : loginUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/auth/login ===> Message : loginUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : /api/auth/validateuser ===> Message : validateUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : /api/auth/validateuser ===> Message : validateUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : /api/auth/validateuser ===> Message : validateUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : /api/auth/validateuser ===> Message : validateUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : /api/auth/validateuser ===> Message : validateUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : /api/auth/login ===> Message : loginUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : /api/auth/login ===> Message : loginUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : /api/auth/login ===> Message : loginUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : /api/auth/login ===> Message : loginUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 12:08:35===> API : /api/auth/login ===> Message : loginUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/auth/validateuser ===> Message : validateUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/auth/validateuser ===> Message : validateUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/auth/validateuser ===> Message : validateUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/auth/validateuser ===> Message : validateUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/auth/validateuser ===> Message : validateUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/auth/login ===> Message : loginUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/auth/login ===> Message : loginUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/auth/login ===> Message : loginUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/auth/login ===> Message : loginUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/auth/login ===> Message : loginUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : /api/auth/validateuser ===> Message : validateUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : /api/auth/validateuser ===> Message : validateUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : /api/auth/validateuser ===> Message : validateUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : /api/auth/validateuser ===> Message : validateUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : /api/auth/validateuser ===> Message : validateUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : /api/auth/login ===> Message : loginUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : /api/auth/login ===> Message : loginUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : /api/auth/login ===> Message : loginUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : /api/auth/login ===> Message : loginUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:20:23===> API : /api/auth/login ===> Message : loginUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/auth/validateuser ===> Message : validateUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/auth/validateuser ===> Message : validateUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/auth/validateuser ===> Message : validateUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/auth/validateuser ===> Message : validateUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/auth/validateuser ===> Message : validateUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/auth/login ===> Message : loginUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/auth/login ===> Message : loginUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/auth/login ===> Message : loginUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/auth/login ===> Message : loginUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/auth/login ===> Message : loginUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/auth/validateuser ===> Message : validateUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/auth/validateuser ===> Message : validateUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/auth/validateuser ===> Message : validateUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/auth/validateuser ===> Message : validateUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/auth/validateuser ===> Message : validateUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/auth/login ===> Message : loginUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/auth/login ===> Message : loginUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/auth/login ===> Message : loginUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/auth/login ===> Message : loginUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/auth/login ===> Message : loginUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/auth/validateuser ===> Message : validateUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/auth/validateuser ===> Message : validateUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/auth/validateuser ===> Message : validateUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/auth/validateuser ===> Message : validateUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/auth/validateuser ===> Message : validateUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/auth/login ===> Message : loginUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/auth/login ===> Message : loginUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/auth/login ===> Message : loginUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/auth/login ===> Message : loginUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/auth/login ===> Message : loginUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:38===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:05:38===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:05:38===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:38===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/auth/validateuser ===> Message : validateUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/auth/validateuser ===> Message : validateUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/auth/validateuser ===> Message : validateUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/auth/validateuser ===> Message : validateUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/auth/validateuser ===> Message : validateUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/auth/login ===> Message : loginUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/auth/login ===> Message : loginUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/auth/login ===> Message : loginUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/auth/login ===> Message : loginUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/auth/login ===> Message : loginUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:56:15===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:56:15===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:56:15===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:15===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:56:15===> API : /api/auth/validateuser ===> Message : validateUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:56:15===> API : /api/auth/validateuser ===> Message : validateUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 18:56:15===> API : /api/auth/validateuser ===> Message : validateUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : /api/auth/validateuser ===> Message : validateUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : /api/auth/validateuser ===> Message : validateUserResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : /api/auth/login ===> Message : loginUser() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : /api/auth/login ===> Message : loginUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : /api/auth/login ===> Message : loginUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : /api/auth/login ===> Message : loginUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : /api/auth/login ===> Message : loginUserResponse() completed

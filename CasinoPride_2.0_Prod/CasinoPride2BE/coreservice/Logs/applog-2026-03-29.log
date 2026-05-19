@@ -1,0 +1,113 @@
+info: ===> TimeStamp : 2026-03-29 14:09:06===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:09:06===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:09:06===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:09:06===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:09:06===> API : /api/core/categories ===> Message : getAllCategoriesResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:09:06===> API : /api/core/categories ===> Message : getAllCategoriesResponse() completed
+info: ===> TimeStamp : 2026-03-29 14:09:07===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:09:07===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:09:07===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:09:08===> API : /api/core/categoryPackages?categoryId=1 ===> Message : getCategoryPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-29 14:09:08===> API : /api/core/categoryPackages?categoryId=1 ===> Message : getCategoryPackages() invoked!!
+info: ===> TimeStamp : 2026-03-29 14:09:08===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:09:08===> API : /api/core/categoryPackages?categoryId=1 ===> Message : getCategoryPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:09:08===> API : /api/core/categoryPackages?categoryId=1 ===> Message : getCategoryPackagesResponse() completed
+info: ===> TimeStamp : 2026-03-29 14:09:44===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:09:44===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:09:44===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:09:44===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:09:44===> API : /api/core/user?userType=11 ===> Message : getUser() invoked!!
+info: ===> TimeStamp : 2026-03-29 14:09:44===> API : /api/core/user?userType=11 ===> Message : getUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-03-29 14:09:44===> API : /api/core/user?userType=11 ===> Message : getUser() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-29 14:09:45===> API : /api/core/user?userType=11 ===> Message : getUserResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:09:45===> API : /api/core/user?userType=11 ===> Message : getUserResponse() completed
+info: ===> TimeStamp : 2026-03-29 14:09:48===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:09:48===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:09:48===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:09:48===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:09:49===> API : /api/core/categories ===> Message : getAllCategoriesResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:09:49===> API : /api/core/categories ===> Message : getAllCategoriesResponse() completed
+info: ===> TimeStamp : 2026-03-29 14:09:51===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:09:51===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:09:51===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:09:51===> API : /api/core/package ===> Message : fetchCoupons() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-29 14:09:51===> API : /api/core/package ===> Message : fetchPackages() invoked!!
+info: ===> TimeStamp : 2026-03-29 14:09:51===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:09:51===> API : /api/core/package ===> Message : fetchPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:09:51===> API : /api/core/package ===> Message : fetchPackagesResponse() completed
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/checkActiveOutlet ===> Message : checkActiveOutlet() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/checkActiveOutlet ===> Message : checkActiveOutlet() invoked!!
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/categories ===> Message : getAllCategoriesResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/categories ===> Message : getAllCategoriesResponse() completed
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/checkActiveOutlet ===> Message : checkActiveOutletResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/checkActiveOutlet ===> Message : checkActiveOutletResponse() completed
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/recentShiftForOutlet?outletDate=2026-03-29 ===> Message : recentShiftForOutlet() invoked!!
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/recentShiftForOutlet?outletDate=2026-03-29 ===> Message : recentShiftForOutlet() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/recentShiftForOutlet?outletDate=2026-03-29 ===> Message : recentShiftForOutlet() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/checkShiftForUser?outletDate=2026-03-29&userId=2&userType=1 ===> Message : checkShiftForUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/checkShiftForUser?outletDate=2026-03-29&userId=2&userType=1 ===> Message : checkShiftForUser() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/checkShiftForUser?outletDate=2026-03-29&userId=2&userType=1 ===> Message : checkShiftForUser() invoked!!
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/recentShiftForOutlet?outletDate=2026-03-29 ===> Message : recentShiftForOutletResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/recentShiftForOutlet?outletDate=2026-03-29 ===> Message : recentShiftForOutletResponse() completed
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/checkShiftForUser?outletDate=2026-03-29&userId=2&userType=1 ===> Message : checkShiftForUserResponse() completed
+info: ===> TimeStamp : 2026-03-29 14:10:04===> API : /api/core/checkShiftForUser?outletDate=2026-03-29&userId=2&userType=1 ===> Message : checkShiftForUserResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:13===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:10:13===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:10:13===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:13===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:10:13===> API : /api/core/package ===> Message : fetchPackages() invoked!!
+info: ===> TimeStamp : 2026-03-29 14:10:13===> API : /api/core/package ===> Message : fetchCoupons() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-29 14:10:13===> API : /api/core/package ===> Message : fetchPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:13===> API : /api/core/package ===> Message : fetchPackagesResponse() completed
+info: ===> TimeStamp : 2026-03-29 14:10:14===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:10:14===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:10:14===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:14===> API : /api/core/coupon ===> Message : fetchCoupons() invoked!!
+info: ===> TimeStamp : 2026-03-29 14:10:14===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:10:14===> API : /api/core/coupon ===> Message : fetchCoupons() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-29 14:10:14===> API : /api/core/coupon ===> Message : fetchCouponsResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:14===> API : /api/core/coupon ===> Message : fetchCouponsResponse() completed
+info: ===> TimeStamp : 2026-03-29 14:10:16===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:10:16===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:10:16===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:16===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:10:16===> API : /api/core/getAgentSettlements?bookingDate=2026-03-29&userTypeId=0 ===> Message : getAgentSettlements() invoked!!
+info: ===> TimeStamp : 2026-03-29 14:10:16===> API : /api/core/getAgentSettlements?bookingDate=2026-03-29&userTypeId=0 ===> Message : getAgentSettlements() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-03-29 14:10:16===> API : /api/core/getAgentSettlements?bookingDate=2026-03-29&userTypeId=0 ===> Message : getAgentSettlements() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-29 14:10:16===> API : /api/core/getAgentSettlements?bookingDate=2026-03-29&userTypeId=0 ===> Message : getAgentSettlements() :: Error :: {"code":"ER_DATA_TOO_LONG","errno":1406,"sqlState":"22001","sqlMessage":"Data too long for column 'paramDate' at row 1","sql":"CALL usp_get_agent_settlements(\n        '2026-03-29',\n        '0',\n        NULL\n        )"}
+info: ===> TimeStamp : 2026-03-29 14:10:16===> API : /api/core/getAgentSettlements?bookingDate=2026-03-29&userTypeId=0 ===> Message : getAgentSettlementsDBResult :: Error :: {"ErrorCode":10005,"ErrorMessage":"Database function error"}
+info: ===> TimeStamp : 2026-03-29 14:10:16===> API : /api/core/getAgentSettlements?bookingDate=2026-03-29&userTypeId=0 ===> Message : getAgentSettlementsResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:16===> API : /api/core/getAgentSettlements?bookingDate=2026-03-29&userTypeId=0 ===> Message : getAgentSettlementsResponse() completed
+info: ===> TimeStamp : 2026-03-29 14:10:17===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:10:17===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:10:17===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:17===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:10:17===> API : /api/core/futureBookingDate ===> Message : fetchFutureBookingDate() invoked!!
+info: ===> TimeStamp : 2026-03-29 14:10:17===> API : /api/core/futureBookingDate ===> Message : fetchFutureBookingDate() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-29 14:10:17===> API : /api/core/futureBookingDate ===> Message : fetchFutureBookingDateResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:17===> API : /api/core/futureBookingDate ===> Message : fetchFutureBookingDateResponse() completed
+info: ===> TimeStamp : 2026-03-29 14:10:24===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-29 14:10:24===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-29 14:10:24===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:24===> API : /api/core/user?userType=0 ===> Message : getUser() invoked!!
+info: ===> TimeStamp : 2026-03-29 14:10:24===> API : /api/core/user?userType=0 ===> Message : getUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-03-29 14:10:24===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-29 14:10:24===> API : /api/core/user?userType=0 ===> Message : getUser() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-29 14:10:24===> API : /api/core/user?userType=0 ===> Message : getUserResponse() invoked!
+info: ===> TimeStamp : 2026-03-29 14:10:24===> API : /api/core/user?userType=0 ===> Message : getUserResponse() completed

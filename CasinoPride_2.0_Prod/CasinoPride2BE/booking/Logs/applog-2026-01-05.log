@@ -1,0 +1,36 @@
+info: ===> TimeStamp : 2026-01-05 11:37:00===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-05 11:37:05===> API : null ===> Message : BOOKING SERVER running on port 9016
+info: ===> TimeStamp : 2026-01-05 16:16:34===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-05 16:16:34===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-05 16:16:35===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-05 16:16:35===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-05 16:16:35===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-05 16:16:35===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-05 16:16:36===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-05 16:16:36===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-05 20:24:34===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-05 20:24:41===> API : null ===> Message : BOOKING SERVER running on port 9016
+info: ===> TimeStamp : 2026-01-05 20:39:24===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-05 20:39:24===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-05 20:39:25===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-05 20:39:25===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-05 20:39:25===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-05 20:39:25===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-05 20:39:25===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-05 20:39:25===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-05 20:40:02===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-05 20:40:02===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-05 20:40:02===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-05 20:40:02===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-05 20:40:02===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-05 20:40:02===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-05 20:40:02===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-05 20:40:02===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-05 23:39:53===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-05 23:39:53===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-05 23:39:53===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-05 23:39:53===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-05 23:39:53===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-05 23:39:53===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-05 23:39:53===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-05 23:39:53===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed

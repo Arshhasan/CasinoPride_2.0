@@ -1,0 +1,615 @@
+info: ===> TimeStamp : 2026-01-12 08:05:17===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-12 08:05:19===> API : null ===> Message : BOOKING SERVER running on port 9016
+info: ===> TimeStamp : 2026-01-12 08:06:17===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 08:06:17===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 08:06:17===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 08:06:17===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 08:06:17===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 08:06:17===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 08:06:17===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 08:06:17===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 09:19:39===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 09:19:39===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 09:19:39===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 09:19:39===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 09:19:39===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 09:19:39===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 09:19:39===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 09:19:39===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 11:02:54===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 11:23:07===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 11:26:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 11:26:30===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 12:08:36===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 12:08:36===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 12:08:36===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 12:08:36===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 12:08:36===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 12:08:36===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 12:08:36===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 12:08:36===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 12:17:05===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:20:24===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:20:24===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:20:24===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:20:24===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:20:24===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:20:24===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:20:24===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:20:24===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:23:57===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 13:29:29===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:32:34===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:42:10===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 13:45:15===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:45:20===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:45:20===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:45:20===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:20===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:45:20===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:45:20===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:45:20===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:45:20===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:45:20===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 13:45:20===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-06'\n        )"}
+info: ===> TimeStamp : 2026-01-12 13:45:20===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:23===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:45:23===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:45:23===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:23===> API : /api/booking/fetchBookings?futureDate=2026-01-08 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:45:23===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:45:23===> API : /api/booking/fetchBookings?futureDate=2026-01-08 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:45:23===> API : /api/booking/fetchBookings?futureDate=2026-01-08 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:45:23===> API : /api/booking/fetchBookings?futureDate=2026-01-08 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 13:45:23===> API : /api/booking/fetchBookings?futureDate=2026-01-08 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:23===> API : /api/booking/fetchBookings?futureDate=2026-01-08 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-08'\n        )"}
+info: ===> TimeStamp : 2026-01-12 13:45:23===> API : /api/booking/fetchBookings?futureDate=2026-01-08 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:45:26===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:45:26===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:45:26===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:26===> API : /api/booking/fetchBookings?futureDate=2026-01-23 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:45:26===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:45:26===> API : /api/booking/fetchBookings?futureDate=2026-01-23 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:45:26===> API : /api/booking/fetchBookings?futureDate=2026-01-23 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:45:27===> API : /api/booking/fetchBookings?futureDate=2026-01-23 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-23'\n        )"}
+info: ===> TimeStamp : 2026-01-12 13:45:27===> API : /api/booking/fetchBookings?futureDate=2026-01-23 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 13:45:27===> API : /api/booking/fetchBookings?futureDate=2026-01-23 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:45:27===> API : /api/booking/fetchBookings?futureDate=2026-01-23 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:28===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:45:28===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:45:28===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:28===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:45:28===> API : /api/booking/fetchBookings?futureDate=2026-01-20 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:45:28===> API : /api/booking/fetchBookings?futureDate=2026-01-20 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:45:28===> API : /api/booking/fetchBookings?futureDate=2026-01-20 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:45:28===> API : /api/booking/fetchBookings?futureDate=2026-01-20 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 13:45:28===> API : /api/booking/fetchBookings?futureDate=2026-01-20 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-20'\n        )"}
+info: ===> TimeStamp : 2026-01-12 13:45:28===> API : /api/booking/fetchBookings?futureDate=2026-01-20 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:28===> API : /api/booking/fetchBookings?futureDate=2026-01-20 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 13:45:30===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 13:45:30===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 13:45:30===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:30===> API : /api/booking/fetchBookings?futureDate=2026-01-10 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 13:45:30===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 13:45:30===> API : /api/booking/fetchBookings?futureDate=2026-01-10 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 13:45:30===> API : /api/booking/fetchBookings?futureDate=2026-01-10 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 13:45:30===> API : /api/booking/fetchBookings?futureDate=2026-01-10 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 13:45:30===> API : /api/booking/fetchBookings?futureDate=2026-01-10 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-10'\n        )"}
+info: ===> TimeStamp : 2026-01-12 13:45:30===> API : /api/booking/fetchBookings?futureDate=2026-01-10 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 13:45:30===> API : /api/booking/fetchBookings?futureDate=2026-01-10 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 14:25:16===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:26:33===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 14:26:34===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 14:26:34===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:26:34===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:26:34===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 14:27:03===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:28:55===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 14:29:10===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:29:10===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:29:10===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:29:10===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:29:10===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:29:10===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 14:29:10===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:29:11===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:29:11===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:43:15===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:43:15===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:43:15===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:43:15===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:43:15===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:43:15===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:43:15===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:43:15===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:43:51===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 14:43:52===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 14:43:55===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 14:43:55===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 14:43:55===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 14:43:55===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 14:43:55===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 14:43:55===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 14:43:55===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 14:43:55===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 14:43:55===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 16:52:39===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 16:52:39===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 16:52:39===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 16:52:39===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 16:52:39===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 16:52:39===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 16:52:39===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 16:52:39===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:39===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:05:42===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:45===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:05:45===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:05:45===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:45===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:05:45===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:05:45===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:05:45===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:05:46===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:05:46===> API : /api/booking/fetchBookings?futureDate=2026-01-01 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:12:44===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:12:44===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:12:44===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:12:44===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:12:44===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:12:44===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:12:44===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:12:44===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:12:53===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:12:53===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:12:53===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:12:53===> API : /api/booking/getUserByPhone?phone=123123123 ===> Message : getUserByPhone() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:12:53===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:12:53===> API : /api/booking/getUserByPhone?phone=123123123 ===> Message : getUserByPhone() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:12:53===> API : /api/booking/getUserByPhone?phone=123123123 ===> Message : getUserByPhone() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:12:54===> API : /api/booking/getUserByPhone?phone=123123123 ===> Message : getUserByPhoneResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:12:54===> API : /api/booking/getUserByPhone?phone=123123123 ===> Message : getUserByPhoneResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:35:51===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:35:51===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:35:51===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:35:51===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:35:51===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:35:51===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:35:51===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:35:51===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:36:00===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:36:00===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:36:00===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:36:00===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:36:00===> API : /api/booking/getUserByPhone?phone=9971433169 ===> Message : getUserByPhone() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:36:00===> API : /api/booking/getUserByPhone?phone=9971433169 ===> Message : getUserByPhone() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:36:00===> API : /api/booking/getUserByPhone?phone=9971433169 ===> Message : getUserByPhone() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:36:00===> API : /api/booking/getUserByPhone?phone=9971433169 ===> Message : getUserByPhoneResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:36:00===> API : /api/booking/getUserByPhone?phone=9971433169 ===> Message : getUserByPhoneResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:48:06===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:48:06===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:48:06===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:48:06===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:48:06===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:48:06===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:48:06===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:48:06===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:48:17===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:48:17===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:48:17===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:48:18===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:48:18===> API : /api/booking/getUserByPhone?phone=123123 ===> Message : getUserByPhone() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:48:18===> API : /api/booking/getUserByPhone?phone=123123 ===> Message : getUserByPhone() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:48:18===> API : /api/booking/getUserByPhone?phone=123123 ===> Message : getUserByPhone() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:48:18===> API : /api/booking/getUserByPhone?phone=123123 ===> Message : getUserByPhoneResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:48:18===> API : /api/booking/getUserByPhone?phone=123123 ===> Message : getUserByPhoneResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:48:33===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:48:33===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:48:33===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:48:33===> API : /api/booking/newBooking ===> Message : newBooking() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:48:33===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:48:33===> API : /api/booking/newBooking ===> Message : newBooking() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:48:33===> API : /api/booking/newBooking ===> Message : getUserById() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:48:33===> API : /api/booking/newBooking ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:48:34===> API : /api/booking/newBooking ===> Message : newBookingResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:48:34===> API : /api/booking/newBooking ===> Message : newBookingResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:48:39===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:48:39===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:48:39===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:48:39===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:48:39===> API : /api/booking/newBooking ===> Message : getUserById() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:48:39===> API : /api/booking/newBooking ===> Message : newBooking() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:48:39===> API : /api/booking/newBooking ===> Message : newBooking() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:48:39===> API : /api/booking/newBooking ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:48:40===> API : /api/booking/newBooking ===> Message : newBookingResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:48:40===> API : /api/booking/newBooking ===> Message : newBookingResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:48:46===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:48:46===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:48:46===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:48:46===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:48:46===> API : /api/booking/newBooking ===> Message : newBooking() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:48:46===> API : /api/booking/newBooking ===> Message : getUserById() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:48:46===> API : /api/booking/newBooking ===> Message : newBooking() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:48:46===> API : /api/booking/newBooking ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:48:47===> API : /api/booking/newBooking ===> Message : newBookingResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:48:47===> API : /api/booking/newBooking ===> Message : newBookingResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:16===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:56:36===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:56:37===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:56:37===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:56:37===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-12'\n        )"}
+info: ===> TimeStamp : 2026-01-12 18:56:37===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 18:56:37===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:37===> API : /api/booking/fetchBookings?futureDate=2026-01-12 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:56:46===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:56:46===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:56:46===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:46===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:56:46===> API : /api/booking/fetchBookings?futureDate=2026-01-13 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:56:46===> API : /api/booking/fetchBookings?futureDate=2026-01-13 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:56:46===> API : /api/booking/fetchBookings?futureDate=2026-01-13 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:56:46===> API : /api/booking/fetchBookings?futureDate=2026-01-13 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:46===> API : /api/booking/fetchBookings?futureDate=2026-01-13 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-12 18:56:46===> API : /api/booking/fetchBookings?futureDate=2026-01-13 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-13'\n        )"}
+info: ===> TimeStamp : 2026-01-12 18:56:46===> API : /api/booking/fetchBookings?futureDate=2026-01-13 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:56:48===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:56:48===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:56:48===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:48===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:56:48===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:56:48===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:56:48===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:48===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:56:55===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:56:55===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:56:55===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:55===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:56:55===> API : /api/booking/getUserByPhone?phone=21312 ===> Message : getUserByPhone() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:56:55===> API : /api/booking/getUserByPhone?phone=21312 ===> Message : getUserByPhone() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:56:55===> API : /api/booking/getUserByPhone?phone=21312 ===> Message : getUserByPhone() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:56:56===> API : /api/booking/getUserByPhone?phone=21312 ===> Message : getUserByPhoneResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:56:56===> API : /api/booking/getUserByPhone?phone=21312 ===> Message : getUserByPhoneResponse() completed
+info: ===> TimeStamp : 2026-01-12 18:57:02===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-12 18:57:02===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-12 18:57:02===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-12 18:57:02===> API : /api/booking/newBooking ===> Message : newBooking() invoked!!
+info: ===> TimeStamp : 2026-01-12 18:57:02===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-12 18:57:02===> API : /api/booking/newBooking ===> Message : newBooking() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-12 18:57:02===> API : /api/booking/newBooking ===> Message : getUserById() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:57:02===> API : /api/booking/newBooking ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-12 18:57:02===> API : /api/booking/newBooking ===> Message : newBookingResponse() invoked!
+info: ===> TimeStamp : 2026-01-12 18:57:02===> API : /api/booking/newBooking ===> Message : newBookingResponse() completed

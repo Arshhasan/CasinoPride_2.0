@@ -1,0 +1,279 @@
+info: ===> TimeStamp : 2026-01-06 08:35:43===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 08:35:43===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 08:35:43===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 08:35:43===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 08:35:43===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-06 08:35:43===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 08:35:43===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 08:35:43===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-06 10:45:15===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 10:45:15===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 10:45:15===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 10:45:15===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 10:45:15===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 10:45:15===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-06 10:45:15===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-06 10:45:15===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-06 11:21:48===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-06'\n        )"}
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-06'\n        )"}
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:49===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-06 17:14:08===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 17:14:08===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 17:14:08===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 17:14:08===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 17:14:08===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-06 17:14:08===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 17:14:08===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 17:14:08===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-06 17:14:44===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 17:14:44===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 17:14:44===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 17:14:44===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDE3OjE0OjA4IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njk5ODQ4fQ.1FpTwjdLLis0cU3hvo8ZvghjN-Dibv7MNoKJPZC97bo')"}
+info: ===> TimeStamp : 2026-01-06 17:14:44===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 17:39:07===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 17:39:07===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 17:39:07===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 17:39:07===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 17:39:07===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDE3OjE0OjA4IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njk5ODQ4fQ.1FpTwjdLLis0cU3hvo8ZvghjN-Dibv7MNoKJPZC97bo')"}
+info: ===> TimeStamp : 2026-01-06 17:39:10===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 17:39:10===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 17:39:10===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 17:39:10===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 17:39:10===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDE3OjE0OjA4IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njk5ODQ4fQ.1FpTwjdLLis0cU3hvo8ZvghjN-Dibv7MNoKJPZC97bo')"}
+info: ===> TimeStamp : 2026-01-06 17:39:15===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 17:39:15===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 17:39:15===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 17:39:15===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDE3OjE0OjA4IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njk5ODQ4fQ.1FpTwjdLLis0cU3hvo8ZvghjN-Dibv7MNoKJPZC97bo')"}
+info: ===> TimeStamp : 2026-01-06 17:39:15===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 17:40:40===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 17:40:40===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 17:40:40===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 17:40:40===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDE3OjE0OjA4IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njk5ODQ4fQ.1FpTwjdLLis0cU3hvo8ZvghjN-Dibv7MNoKJPZC97bo')"}
+info: ===> TimeStamp : 2026-01-06 17:40:40===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 17:42:16===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 17:42:16===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 17:42:16===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 17:42:16===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 17:42:16===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDE3OjE0OjA4IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njk5ODQ4fQ.1FpTwjdLLis0cU3hvo8ZvghjN-Dibv7MNoKJPZC97bo')"}
+info: ===> TimeStamp : 2026-01-06 17:44:18===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 17:44:18===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 17:44:18===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 17:44:18===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 17:44:18===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDE3OjE0OjA4IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njk5ODQ4fQ.1FpTwjdLLis0cU3hvo8ZvghjN-Dibv7MNoKJPZC97bo')"}
+info: ===> TimeStamp : 2026-01-06 20:38:34===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-06 20:38:40===> API : null ===> Message : BOOKING SERVER running on port 9016
+info: ===> TimeStamp : 2026-01-06 20:45:24===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:45:24===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:45:24===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:45:24===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'undefined')"}
+info: ===> TimeStamp : 2026-01-06 20:45:24===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 20:45:31===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:45:31===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:45:31===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:45:31===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 20:45:31===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'undefined')"}
+info: ===> TimeStamp : 2026-01-06 20:45:46===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:45:46===> API : null ===> Message : validateRequest() Error:: Invalid Request :: 
+      {"apiUri":"/api/core/categories"}
+info: ===> TimeStamp : 2026-01-06 20:45:46===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:45:46===> API : null ===> Message : validateRequest() Error:: Invalid Request :: 
+      {"apiUri":"/favicon.ico"}
+info: ===> TimeStamp : 2026-01-06 20:46:23===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:46:23===> API : null ===> Message : validateRequest() Error:: Invalid Request :: 
+      {"apiUri":"/api/core/categories"}
+info: ===> TimeStamp : 2026-01-06 20:46:23===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:46:23===> API : null ===> Message : validateRequest() Error:: Invalid Request :: 
+      {"apiUri":"/favicon.ico"}
+info: ===> TimeStamp : 2026-01-06 20:46:27===> API : null ===> Message : validateRequest() Error:: Invalid Request :: 
+      {"apiUri":"/api/core/categories"}
+info: ===> TimeStamp : 2026-01-06 20:46:27===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:46:27===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:46:27===> API : null ===> Message : validateRequest() Error:: Invalid Request :: 
+      {"apiUri":"/favicon.ico"}
+info: ===> TimeStamp : 2026-01-06 20:47:35===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:47:35===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:47:35===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:47:35===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 20:47:35===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'undefined')"}
+info: ===> TimeStamp : 2026-01-06 20:48:05===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:48:05===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:48:05===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:48:05===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'YOUR_JWT_TOKEN_HERE')"}
+info: ===> TimeStamp : 2026-01-06 20:48:05===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 20:48:32===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:48:32===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:48:32===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:48:32===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 20:48:32===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-06'\n        )"}
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() invoked!!
+info: ===> TimeStamp : 2026-01-06 20:56:17===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : getBookingDetails() :: Error :: {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10011","sqlMessage":"No Bookings For Selected Date","sql":"CALL usp_fetch_bookings(\n        '2026-01-06'\n        )"}
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookingsResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookings :: Error :: {"ErrorCode":10011,"ErrorMessage":"No Bookings For Selected Date"}
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/booking/fetchBookings?futureDate=2026-01-06 ===> Message : fetchBookingsResponse() completed
+info: ===> TimeStamp : 2026-01-06 20:58:04===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:58:04===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:58:04===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:58:04===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 20:58:04===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 20:59:20===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:59:20===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:59:20===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:59:20===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 20:59:20===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 20:59:30===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:59:30===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:59:30===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:59:30===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 20:59:30===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 20:59:32===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:59:32===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:59:32===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:59:32===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 20:59:32===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:10:04===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:10:04===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:10:04===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:10:04===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:10:04===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:10:24===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:10:24===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:10:24===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:10:24===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 21:10:24===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-01-06 21:10:24===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 21:10:24===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 21:10:24===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed
+info: ===> TimeStamp : 2026-01-06 21:10:32===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:10:32===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:10:32===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:10:32===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDIxOjEwOjI0IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3NzE0MDI0fQ.uKK7lx1Jzt-_dDZ0fG-8m2J091HcNSA3IHyryh_jSuM')"}
+info: ===> TimeStamp : 2026-01-06 21:10:32===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:10:50===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:10:50===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:10:50===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:10:50===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:10:50===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:13:07===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:13:07===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:13:07===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:13:07===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:13:07===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:13:08===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:13:08===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:13:09===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:13:09===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:13:09===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:13:10===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:13:10===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:13:10===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:13:10===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:13:10===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:13:22===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:13:22===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:13:22===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:13:22===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:13:22===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:15:03===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:15:03===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:15:03===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:15:03===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:15:03===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:15:05===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:15:05===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:15:05===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:15:05===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:15:05===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:15:19===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:15:19===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:15:19===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:15:19===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:15:19===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:30:09===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:30:09===> API : null ===> Message : validateRequest() Error:: Invalid Request :: 
+      {"apiUri":"/api/core/__health"}
+info: ===> TimeStamp : 2026-01-06 21:30:09===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:30:09===> API : null ===> Message : validateRequest() Error:: Invalid Request :: 
+      {"apiUri":"/favicon.ico"}
+info: ===> TimeStamp : 2026-01-06 21:30:14===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:30:14===> API : null ===> Message : validateRequest() Error:: Invalid Request :: 
+      {"apiUri":"/api/core/__health"}
+info: ===> TimeStamp : 2026-01-06 21:30:14===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:30:14===> API : null ===> Message : validateRequest() Error:: Invalid Request :: 
+      {"apiUri":"/favicon.ico"}
+info: ===> TimeStamp : 2026-01-06 21:30:23===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:30:23===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:30:23===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:30:23===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/__health%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:30:23===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:30:25===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:30:25===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:30:25===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:30:25===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:30:25===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/__health%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:30:26===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:30:26===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:30:26===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:30:26===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/__health%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:30:26===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:31:27===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:31:27===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:31:27===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:31:27===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}
+info: ===> TimeStamp : 2026-01-06 21:31:27===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '//api/core/categories%0A',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:31:43===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 21:31:43===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 21:31:43===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 21:31:43===> API : null ===> Message : validateRequest() :: Error :: Helper {"code":"ER_SIGNAL_EXCEPTION","errno":1644,"sqlState":"10001","sqlMessage":"Invalid Request URL","sql":"CALL usp_validate_request(\n              '/api/core/categories',\n              'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0aW1lIjoiVHVlIEphbiAwNiAyMDI2IDEwOjQ1OjE1IEdNVCswNTMwIChJbmRpYSBTdGFuZGFyZCBUaW1lKSIsInVzZXJJZCI6MiwiaWF0IjoxNzY3Njc2NTE1fQ.EqL4NMCNKXhjtlSi19yLIGQj99c9aS_Qy_Y5lm5CXeU')"}
+info: ===> TimeStamp : 2026-01-06 21:31:43===> API : null ===> Message : validateRequest() :: Error :: PP {"ErrorCode":10001,"ErrorMessage":"Invalid Request URL"}

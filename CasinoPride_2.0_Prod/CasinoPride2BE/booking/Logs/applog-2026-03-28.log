@@ -1,0 +1,10 @@
+info: ===> TimeStamp : 2026-03-28 19:23:49===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-03-28 19:23:57===> API : null ===> Message : BOOKING SERVER running on port 9016
+info: ===> TimeStamp : 2026-03-28 19:50:01===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-03-28 19:50:01===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-03-28 19:50:02===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-03-28 19:50:02===> API : /api/booking/displayPackages ===> Message : displayPackages() invoked!!
+info: ===> TimeStamp : 2026-03-28 19:50:02===> API : /api/booking/displayPackages ===> Message : displayPackages() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-03-28 19:50:02===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-03-28 19:50:02===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() invoked!
+info: ===> TimeStamp : 2026-03-28 19:50:02===> API : /api/booking/displayPackages ===> Message : displayPackagesResponse() completed

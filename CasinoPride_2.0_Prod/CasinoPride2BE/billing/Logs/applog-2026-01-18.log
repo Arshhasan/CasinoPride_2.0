@@ -1,0 +1,46 @@
+info: ===> TimeStamp : 2026-01-18 16:25:17===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-18 16:25:19===> API : null ===> Message : BILLING SERVER running on port 9018
+info: ===> TimeStamp : 2026-01-18 16:40:43===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-18 16:40:43===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-18 16:40:43===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-18 16:40:43===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-18 16:40:43===> API : /api/billing/cashierReportShiftWise?date=2026-01-15&shiftId=2&reportTypeId=7 ===> Message : cashierReportShiftWise() invoked!!
+info: ===> TimeStamp : 2026-01-18 16:40:43===> API : /api/billing/cashierReportShiftWise?date=2026-01-15&shiftId=2&reportTypeId=7 ===> Message : cashierReportShiftWise() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-18 16:40:46===> API : /api/billing/cashierReportShiftWise?date=2026-01-15&shiftId=2&reportTypeId=7 ===> Message : uploadReportFile() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-18 16:40:46===> API : /api/billing/cashierReportShiftWise?date=2026-01-15&shiftId=2&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() invoked!
+info: ===> TimeStamp : 2026-01-18 16:40:46===> API : /api/billing/cashierReportShiftWise?date=2026-01-15&shiftId=2&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() completed
+info: ===> TimeStamp : 2026-01-18 16:40:46===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-18 16:40:46===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-18 16:40:46===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-18 16:40:46===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-18 16:40:46===> API : /api/billing/cashierReportShiftWise?date=2026-01-15&shiftId=2&reportTypeId=7 ===> Message : cashierReportShiftWise() invoked!!
+info: ===> TimeStamp : 2026-01-18 16:40:46===> API : /api/billing/cashierReportShiftWise?date=2026-01-15&shiftId=2&reportTypeId=7 ===> Message : cashierReportShiftWise() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-18 16:40:46===> API : /api/billing/cashierReportShiftWise?date=2026-01-15&shiftId=2&reportTypeId=7 ===> Message : uploadReportFile() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-18 16:40:46===> API : /api/billing/cashierReportShiftWise?date=2026-01-15&shiftId=2&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() invoked!
+info: ===> TimeStamp : 2026-01-18 16:40:46===> API : /api/billing/cashierReportShiftWise?date=2026-01-15&shiftId=2&reportTypeId=7 ===> Message : cashierReportShiftWiseResponse() completed
+info: ===> TimeStamp : 2026-01-18 17:12:22===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-18 17:12:22===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-18 17:12:22===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-18 17:12:22===> API : /api/billing/addBillingDetails ===> Message : addBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-18 17:12:22===> API : /api/billing/addBillingDetails ===> Message : getPackageItemDetails() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-18 17:12:22===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-18 17:12:22===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-18 17:12:22===> API : /api/billing/addBillingDetails ===> Message : newBooking() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-18 17:12:24===> API : /api/billing/addBillingDetails ===> Message : addBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-18 17:12:24===> API : /api/billing/addBillingDetails ===> Message : addBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-18 17:12:24===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-18 17:12:24===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-18 17:12:24===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-18 17:12:24===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-18 17:12:24===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-18 17:12:24===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBill() invoked!!
+info: ===> TimeStamp : 2026-01-18 17:12:25===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() completed
+info: ===> TimeStamp : 2026-01-18 17:12:25===> API : /api/billing/updateItemDetailsBill ===> Message : updateItemDetailsBillResponse() invoked!
+info: ===> TimeStamp : 2026-01-18 17:12:27===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-18 17:12:27===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-18 17:12:27===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-18 17:12:27===> API : /api/billing/uploadBillFile ===> Message : uploadBillFile() invoked!!
+info: ===> TimeStamp : 2026-01-18 17:12:27===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-18 17:12:27===> API : /api/billing/uploadBillFile ===> Message : uploadBillFile() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-18 17:12:27===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() invoked!
+info: ===> TimeStamp : 2026-01-18 17:12:27===> API : /api/billing/uploadBillFile ===> Message : uploadBillFileResponse() completed

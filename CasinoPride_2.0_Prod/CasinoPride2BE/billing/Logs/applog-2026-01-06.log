@@ -1,0 +1,162 @@
+info: ===> TimeStamp : 2026-01-06 11:19:09===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 11:19:09===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 11:19:09===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 11:19:09===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 11:19:09===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 11:19:09===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 11:19:09===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 11:19:09===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 11:19:09===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBill() invoked!!
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBill() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBilliDetailsByBillDate() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() invoked!!
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBilliDetailsByBillDate() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:19:10===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-06 11:19:11===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBillResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:19:11===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBillResponse() completed
+info: ===> TimeStamp : 2026-01-06 11:19:11===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:19:11===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() completed
+info: ===> TimeStamp : 2026-01-06 11:19:11===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 11:19:11===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 11:19:11===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 11:19:12===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 11:19:12===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() invoked!!
+info: ===> TimeStamp : 2026-01-06 11:19:12===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 11:19:13===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:19:13===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() completed
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBilliDetailsByBillDate() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBill() invoked!!
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBill() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() invoked!!
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBilliDetailsByBillDate() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 11:21:52===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-06 11:21:53===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:53===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-06 11:21:53===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:53===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() completed
+info: ===> TimeStamp : 2026-01-06 11:21:53===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 11:21:53===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 11:21:53===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:53===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 11:21:53===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() invoked!!
+info: ===> TimeStamp : 2026-01-06 11:21:53===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 11:21:54===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBillResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:54===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBillResponse() completed
+info: ===> TimeStamp : 2026-01-06 11:21:54===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 11:21:55===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() completed
+info: ===> TimeStamp : 2026-01-06 20:38:36===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-06 20:38:37===> API : null ===> Message : BILLING SERVER running on port 9018
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBilliDetailsByBillDate() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBill() invoked!!
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBill() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() invoked!!
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBilliDetailsByBillDate() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:18===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-06 20:56:19===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:19===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() completed
+info: ===> TimeStamp : 2026-01-06 20:56:19===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:56:19===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:56:19===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:19===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 20:56:19===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() invoked!!
+info: ===> TimeStamp : 2026-01-06 20:56:19===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 20:56:19===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBillResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:19===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBillResponse() completed
+info: ===> TimeStamp : 2026-01-06 20:56:20===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:20===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() completed
+info: ===> TimeStamp : 2026-01-06 20:56:32===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:56:32===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:56:32===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:56:32===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:56:32===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:56:32===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:56:32===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:32===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:32===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() invoked!!
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBilliDetailsByBillDate() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBill() invoked!!
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBill() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetails() invoked!!
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBilliDetailsByBillDate() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:33===> API : /api/billing/getBillingDetails?billId=0&userId=0&billingDate=2026-01-01&shiftId=0&isBookingWebsite=0&futureDate=&fromDate=&toDate= ===> Message : getBillingDetailsResponse() completed
+info: ===> TimeStamp : 2026-01-06 20:56:34===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:34===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() completed
+info: ===> TimeStamp : 2026-01-06 20:56:34===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-06 20:56:34===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-06 20:56:34===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:34===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-06 20:56:34===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() invoked!!
+info: ===> TimeStamp : 2026-01-06 20:56:34===> API : /api/billing/noShowGuestList ===> Message : noShowGuestList() :: DB :: Invoked !
+info: ===> TimeStamp : 2026-01-06 20:56:34===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBillResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:34===> API : /api/billing/fetchVoidBill ===> Message : fetchVoidBillResponse() completed
+info: ===> TimeStamp : 2026-01-06 20:56:34===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() invoked!
+info: ===> TimeStamp : 2026-01-06 20:56:34===> API : /api/billing/noShowGuestList ===> Message : noShowGuestListResponse() completed

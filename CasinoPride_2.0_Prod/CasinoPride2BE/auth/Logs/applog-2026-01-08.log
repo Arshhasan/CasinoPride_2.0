@@ -1,0 +1,20 @@
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : /api/auth/validateuser ===> Message : validateUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : /api/auth/validateuser ===> Message : validateUser() invoked!!
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : /api/auth/validateuser ===> Message : validateUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : /api/auth/validateuser ===> Message : validateUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : /api/auth/validateuser ===> Message : validateUserResponse() completed
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : null ===> Message : fetchDBSettings()
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : null ===> Message : validateRequest() invoked
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : null ===> Message : validateRequest() Invoked!
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : null ===> Message : validRequest() :: Api validated Successfully
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : /api/auth/login ===> Message : loginUser() invoked!!
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : /api/auth/login ===> Message : loginUser() :: Request Object :: [object Object]
+info: ===> TimeStamp : 2026-01-08 12:54:50===> API : /api/auth/login ===> Message : loginUserDB() Invoked !
+info: ===> TimeStamp : 2026-01-08 12:54:51===> API : /api/auth/login ===> Message : loginUserResponse() invoked!
+info: ===> TimeStamp : 2026-01-08 12:54:51===> API : /api/auth/login ===> Message : loginUserResponse() completed
+info: ===> TimeStamp : 2026-01-08 13:11:34===> API : null ===> Message : startAuthServer Invoked()
+info: ===> TimeStamp : 2026-01-08 13:11:35===> API : null ===> Message : AUTH SERVER running on port 9012
